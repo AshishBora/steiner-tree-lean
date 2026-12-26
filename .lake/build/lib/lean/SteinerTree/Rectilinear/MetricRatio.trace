@@ -1,0 +1,29 @@
+{"synthetic": false,
+ "outputs":
+ {"o": ["9416433007583426416"],
+  "i": "12898022383930578510",
+  "c": "10701644778770201736"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean /Users/abora/.elan/toolchains/leanprover--lean4---v4.23.0/bin/lean /Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/SteinerTree/Rectilinear/MetricRatio.lean -o /Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean/SteinerTree/Rectilinear/MetricRatio.olean -i /Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean/SteinerTree/Rectilinear/MetricRatio.ilean -c /Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/ir/SteinerTree/Rectilinear/MetricRatio.c --setup /Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/ir/SteinerTree/Rectilinear/MetricRatio.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["SteinerTree.Rectilinear.MetricRatio:deps",
+   [["deps",
+     [["SteinerTree/SteinerTree:extraDep", [["@SteinerTree:extraDep", "1723"]]],
+      ["imports",
+       [["SteinerTree.Rectilinear.Metric transitive imports (legacy)", "1723"],
+        ["SteinerTree.Rectilinear.Metric:importAllArts",
+         "12754251009030045876"]]]]],
+    ["libs",
+     [["import dynlibs", "1723"],
+      ["package external libraries", "1723"],
+      ["module dynlibs", "1723"],
+      ["module plugins", "1723"]]]]],
+  ["Lean 4.23.0, commit 50aaf682e9b74ab92880292a25c68baa1cc81c87",
+   "5786258275165720599"],
+  ["/Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/SteinerTree/Rectilinear/MetricRatio.lean",
+   "6047722447944098551"],
+  ["options", "1723"],
+  ["Module.leanArgs: #[]", "1723"]],
+ "depHash": "15705427213968510560"}

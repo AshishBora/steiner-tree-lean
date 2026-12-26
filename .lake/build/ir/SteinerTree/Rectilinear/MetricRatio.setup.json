@@ -1,0 +1,8 @@
+{"plugins": [],
+ "options": {},
+ "name": "SteinerTree.Rectilinear.MetricRatio",
+ "isModule": false,
+ "importArts":
+ {"SteinerTree.Rectilinear.Metric":
+  ["/Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean/SteinerTree/Rectilinear/Metric.olean"]},
+ "dynlibs": []}

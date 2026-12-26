@@ -1,0 +1,18 @@
+{"plugins": [],
+ "options": {},
+ "name": "SteinerTree",
+ "isModule": false,
+ "importArts":
+ {"SteinerTree.Rectilinear.MetricRatio":
+  ["/Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean/SteinerTree/Rectilinear/MetricRatio.olean"],
+  "SteinerTree.Rectilinear.Metric":
+  ["/Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean/SteinerTree/Rectilinear/Metric.olean"],
+  "SteinerTree.Rectilinear.HananGrid":
+  ["/Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean/SteinerTree/Rectilinear/HananGrid.olean"],
+  "SteinerTree.Euclidean3D.Platonic":
+  ["/Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean/SteinerTree/Euclidean3D/Platonic.olean"],
+  "SteinerTree.Euclidean3D.LowerBounds":
+  ["/Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean/SteinerTree/Euclidean3D/LowerBounds.olean"],
+  "SteinerTree.Euclidean3D.BoerdijkCoxeter":
+  ["/Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean/SteinerTree/Euclidean3D/BoerdijkCoxeter.olean"]},
+ "dynlibs": []}

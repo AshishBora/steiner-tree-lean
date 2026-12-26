@@ -1,0 +1,26 @@
+{"synthetic": false,
+ "outputs":
+ {"o": ["14998554772846054334"],
+  "i": "4468530899827954909",
+  "c": "4093140920723420792"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean /Users/abora/.elan/toolchains/leanprover--lean4---v4.23.0/bin/lean /Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/SteinerTree/Euclidean3D/Platonic.lean -o /Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean/SteinerTree/Euclidean3D/Platonic.olean -i /Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/lib/lean/SteinerTree/Euclidean3D/Platonic.ilean -c /Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/ir/SteinerTree/Euclidean3D/Platonic.c --setup /Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/.lake/build/ir/SteinerTree/Euclidean3D/Platonic.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["SteinerTree.Euclidean3D.Platonic:deps",
+   [["deps",
+     [["SteinerTree/SteinerTree:extraDep", [["@SteinerTree:extraDep", "1723"]]],
+      ["imports", "1723"]]],
+    ["libs",
+     [["import dynlibs", "1723"],
+      ["package external libraries", "1723"],
+      ["module dynlibs", "1723"],
+      ["module plugins", "1723"]]]]],
+  ["Lean 4.23.0, commit 50aaf682e9b74ab92880292a25c68baa1cc81c87",
+   "5786258275165720599"],
+  ["/Users/abora/.gemini/antigravity/scratch/steiner-tree-lean/SteinerTree/Euclidean3D/Platonic.lean",
+   "1194216422800490415"],
+  ["options", "1723"],
+  ["Module.leanArgs: #[]", "1723"]],
+ "depHash": "1111048275296877140"}

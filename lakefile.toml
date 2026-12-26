@@ -1,0 +1,6 @@
+name = "SteinerTree"
+version = "0.1.0"
+defaultTargets = ["SteinerTree"]
+
+[[lean_lib]]
+name = "SteinerTree"
