@@ -27,3 +27,13 @@ import SteinerTree
 #check @SteinerTree.Euclidean3D.dihedral_twist_elimination
 #check @SteinerTree.Euclidean3D.cross_edge_sos_case1
 #check @SteinerTree.Euclidean3D.cross_edge_sos_case2
+
+-- Track C: Necessary Steiner Points on Bounded Integer Grids (RES-STEINER-GRID-SMIN)
+#check @SteinerTree.Grid.l1Dist_mod_two_eq_coordSum_diff
+#check @SteinerTree.Grid.same_parity_distinct_l1Dist_ge_two
+#check @SteinerTree.Grid.l1TreeLen_ge_length_and_deficit
+#check @SteinerTree.Grid.universal_parity_degree_deficit
+#check @SteinerTree.Grid.exact_tight_star_tree_theorem
+#check @SteinerTree.Grid.grid_packing_upper_bound
+#check @SteinerTree.Grid.grid_2x2_all_vertices_degree_two
+#check @SteinerTree.Grid.staggered_comb_smin_bound

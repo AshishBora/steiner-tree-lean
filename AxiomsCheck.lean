@@ -26,3 +26,12 @@ import SteinerTree
 #print axioms SteinerTree.Euclidean3D.dihedral_twist_elimination
 #print axioms SteinerTree.Euclidean3D.cross_edge_sos_case1
 #print axioms SteinerTree.Euclidean3D.cross_edge_sos_case2
+
+#print axioms SteinerTree.Grid.l1Dist_mod_two_eq_coordSum_diff
+#print axioms SteinerTree.Grid.same_parity_distinct_l1Dist_ge_two
+#print axioms SteinerTree.Grid.l1TreeLen_ge_length_and_deficit
+#print axioms SteinerTree.Grid.universal_parity_degree_deficit
+#print axioms SteinerTree.Grid.exact_tight_star_tree_theorem
+#print axioms SteinerTree.Grid.grid_packing_upper_bound
+#print axioms SteinerTree.Grid.grid_2x2_all_vertices_degree_two
+#print axioms SteinerTree.Grid.staggered_comb_smin_bound
