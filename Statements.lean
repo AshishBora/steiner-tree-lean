@@ -37,3 +37,12 @@ import SteinerTree
 #check @SteinerTree.Grid.grid_packing_upper_bound
 #check @SteinerTree.Grid.grid_2x2_all_vertices_degree_two
 #check @SteinerTree.Grid.staggered_comb_smin_bound
+
+-- Track D: Tight-Span Steiner Trees & Gromov Hyperbolicity (RES-STEINER-TIGHTSPAN-GROMOV)
+#check @SteinerTree.TightSpan.kuratowski_isometry
+#check @SteinerTree.TightSpan.katetov_contraction
+#check @SteinerTree.TightSpan.katetov_tree_contraction
+#check @SteinerTree.TightSpan.three_point_half_perimeter_exact
+#check @SteinerTree.TightSpan.four_point_tight_span_lower_bound
+#check @SteinerTree.TightSpan.four_point_tight_span_exact_realization
+#check @SteinerTree.TightSpan.gromov_hyperbolicity_steiner_ratio_surplus

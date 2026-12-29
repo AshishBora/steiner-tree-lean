@@ -35,3 +35,11 @@ import SteinerTree
 #print axioms SteinerTree.Grid.grid_packing_upper_bound
 #print axioms SteinerTree.Grid.grid_2x2_all_vertices_degree_two
 #print axioms SteinerTree.Grid.staggered_comb_smin_bound
+
+#print axioms SteinerTree.TightSpan.kuratowski_isometry
+#print axioms SteinerTree.TightSpan.katetov_contraction
+#print axioms SteinerTree.TightSpan.katetov_tree_contraction
+#print axioms SteinerTree.TightSpan.three_point_half_perimeter_exact
+#print axioms SteinerTree.TightSpan.four_point_tight_span_lower_bound
+#print axioms SteinerTree.TightSpan.four_point_tight_span_exact_realization
+#print axioms SteinerTree.TightSpan.gromov_hyperbolicity_steiner_ratio_surplus

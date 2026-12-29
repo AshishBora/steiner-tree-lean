@@ -5,3 +5,4 @@ import SteinerTree.Euclidean3D.BoerdijkCoxeter
 import SteinerTree.Euclidean3D.Platonic
 import SteinerTree.Euclidean3D.LowerBounds
 import SteinerTree.Grid.UnavoidableSteiner
+import SteinerTree.TightSpan.GromovSteiner
