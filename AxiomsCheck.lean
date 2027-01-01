@@ -43,3 +43,11 @@ import SteinerTree
 #print axioms SteinerTree.TightSpan.four_point_tight_span_lower_bound
 #print axioms SteinerTree.TightSpan.four_point_tight_span_exact_realization
 #print axioms SteinerTree.TightSpan.gromov_hyperbolicity_steiner_ratio_surplus
+
+#print axioms SteinerTree.BCR.collapse_preserves_bcr_feasible
+#print axioms SteinerTree.BCR.terminal_bypass_preserves_bcr_feasible
+#print axioms SteinerTree.BCR.steiner_matching_bcr_four_thirds
+#print axioms SteinerTree.BCR.steiner_star_forest_bcr_bound
+#print axioms SteinerTree.BCR.integral_matching_six_fifths
+#print axioms SteinerTree.BCR.integral_star_forest_four_thirds
+#print axioms SteinerTree.BCR.bcr_gap_corollaries_strictly_below_bgt

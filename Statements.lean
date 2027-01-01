@@ -46,3 +46,12 @@ import SteinerTree
 #check @SteinerTree.TightSpan.four_point_tight_span_lower_bound
 #check @SteinerTree.TightSpan.four_point_tight_span_exact_realization
 #check @SteinerTree.TightSpan.gromov_hyperbolicity_steiner_ratio_surplus
+
+-- Track E: BCR Quasibipartization Beyond Quasi-Bipartite Steiner Trees (RES-STEINER-BCR-QB)
+#check @SteinerTree.BCR.collapse_preserves_bcr_feasible
+#check @SteinerTree.BCR.terminal_bypass_preserves_bcr_feasible
+#check @SteinerTree.BCR.steiner_matching_bcr_four_thirds
+#check @SteinerTree.BCR.steiner_star_forest_bcr_bound
+#check @SteinerTree.BCR.integral_matching_six_fifths
+#check @SteinerTree.BCR.integral_star_forest_four_thirds
+#check @SteinerTree.BCR.bcr_gap_corollaries_strictly_below_bgt
