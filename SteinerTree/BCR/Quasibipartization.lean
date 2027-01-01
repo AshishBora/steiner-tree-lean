@@ -403,17 +403,25 @@ theorem steiner_star_forest_bcr_bound
 /-- **Theorem 4a (Exact 6/5 Integral Quasibipartization Bound for Steiner-Matching Graphs).**
     On any 2-Steiner double-star with `a >= 2` terminals on `u` (min edge `alpha1`, sum `Cu`),
     `b >= 2` terminals on `v` (min edge `beta1`, sum `Cv`), and Steiner-Steiner edge `w`,
-    the best of collapsing `u → v`, routing through `p1`, or routing through `q1` incurs
-    extra cost `delta <= (Cu + Cv + w) / 5`. -/
+    if `delta <= alpha1`, `delta <= beta1`, and whenever `a = 2 ∨ b = 2` we also have `delta <= w`
+    (from collapsing the size-2 side), then `5 * delta <= Cu + Cv + w` unconditionally
+    (without assuming `delta <= w` when `a >= 3` and `b >= 3`). -/
 theorem integral_matching_six_fifths
     (a b alpha1 beta1 w Cu Cv delta : Nat)
     (ha : a ≥ 2) (hb : b ≥ 2)
     (hCu : a * alpha1 ≤ Cu) (hCv : b * beta1 ≤ Cv)
-    (hw : delta ≤ w) (hA : delta ≤ alpha1) (hB : delta ≤ beta1) :
+    (hw : (a = 2 ∨ b = 2) → delta ≤ w) (hA : delta ≤ alpha1) (hB : delta ≤ beta1) :
     5 * delta ≤ Cu + Cv + w := by
-  have h1 : 2 * alpha1 ≤ Cu := Nat.le_trans (Nat.mul_le_mul_right alpha1 ha) hCu
-  have h2 : 2 * beta1 ≤ Cv := Nat.le_trans (Nat.mul_le_mul_right beta1 hb) hCv
-  omega
+  by_cases h2 : a = 2 ∨ b = 2
+  · have hdw : delta ≤ w := hw h2
+    have h1 : 2 * alpha1 ≤ Cu := Nat.le_trans (Nat.mul_le_mul_right alpha1 ha) hCu
+    have h2' : 2 * beta1 ≤ Cv := Nat.le_trans (Nat.mul_le_mul_right beta1 hb) hCv
+    omega
+  · have ha3 : a ≥ 3 := by omega
+    have hb3 : b ≥ 3 := by omega
+    have h1 : 3 * alpha1 ≤ Cu := Nat.le_trans (Nat.mul_le_mul_right alpha1 ha3) hCu
+    have h2' : 3 * beta1 ≤ Cv := Nat.le_trans (Nat.mul_le_mul_right beta1 hb3) hCv
+    omega
 
 /-- **Theorem 4b (Exact 4/3 Integral Quasibipartization Bound for Steiner-Star-Forest Graphs).**
     On any leaf `u` of an arbitrary-degree Steiner star with `a >= 2` terminals
@@ -450,26 +458,34 @@ theorem integral_star_forest_four_thirds
     exact Nat.le_trans hmul hsum
   exact Nat.le_of_mul_le_mul_left h3 ha1_pos
 
-/-- **Theorem 5 (Combined Sub-1.9988 BCR Integrality Gap Arithmetic Corollaries).**
+/-- **Theorem 5 (Combined Sub-1.898 BCR Integrality Gap Arithmetic Corollaries).**
     Combining with Goemans–Olver–Rothvoß–Zenklusen (73/60 on quasi-bipartite graphs):
-    (1) Steiner-matching gap: `(73/60) * (4/3) = 73/45 < 1.6223 < 1.9988`.
-    (2) Steiner-star-forest gap: `(73/60) * ((5 + 4√2)/7) < 1.8523 < 1.9988`. -/
+    (1) Steiner-matching gap: `(73/60) * (4/3) = 73/45 < 1.6223`.
+    (2) Steiner-star-forest gap: `(73/60) * ((5 + 4√2)/7) < 18523/10000 = 1.8523 < 1.898`
+        (strictly below Paschmanns–Traub's general 1.898 bound), certified via exact
+        squared-integer arithmetic `(73 * 4000)^2 * 2 < (18523 * 42 - 73 * 5000)^2`. -/
 theorem bcr_gap_corollaries_strictly_below_bgt :
     73 * 10000 < 16223 * 45 ∧
-    (73 * 4) * (73 * 4) * 2 < (18523 * 42 - 73 * 5000) * (18523 * 42 - 73 * 5000) := by
+    73 * 5000 < 18523 * 42 ∧
+    (73 * 4000) * (73 * 4000) * 2 < (18523 * 42 - 73 * 5000) * (18523 * 42 - 73 * 5000) ∧
+    18523 < 18980 := by
   decide
 
-/-! ### Mandatory Non-Vacuity & Exact Tightness Witnesses -/
+/-! ### Mandatory Non-Vacuity & Exact Algebraic-Tightness Witnesses -/
 
 /-- Witness 1 (Non-vacuity + Exact Tightness for Theorem 2 at 4/3):
     `F = 1, w = 2, Au = Av = 2, Cu = Cv = 2, delta = 2` gives `3 * 2 = 2 + 2 + 2 * 1`. -/
 example : 3 * 2 ≤ 2 + 2 + 2 * 1 :=
   steiner_matching_bcr_four_thirds 1 2 2 2 2 2 2 (by decide) (by decide) (by decide) (by decide) (by decide)
 
-/-- Witness 2 (Non-vacuity + Exact Tightness for Theorem 4a at 6/5 — Unit Double-Star K_{1,2}-K_{1,2}):
+/-- Witness 2a (Non-vacuity + Exact Tightness for Theorem 4a at 6/5, case `a = b = 2`):
     `a = 2, b = 2, alpha1 = 1, beta1 = 1, w = 1, Cu = 2, Cv = 2, delta = 1` gives `5 * 1 = 2 + 2 + 1`. -/
 example : 5 * 1 ≤ 2 + 2 + 1 :=
-  integral_matching_six_fifths 2 2 1 1 1 2 2 1 (by decide) (by decide) (by decide) (by decide) (by decide) (by decide) (by decide)
+  integral_matching_six_fifths 2 2 1 1 1 2 2 1 (by decide) (by decide) (by decide) (by decide) (fun _ => by decide) (by decide) (by decide)
+
+/-- Witness 2b (Non-vacuity for Theorem 4a in the `a, b >= 3` branch with `w = 0 < delta = 1`): -/
+example : 5 * 1 ≤ 3 + 3 + 0 :=
+  integral_matching_six_fifths 3 3 1 1 0 3 3 1 (by decide) (by decide) (by decide) (by decide) (fun h => by omega) (by decide) (by decide)
 
 /-- Witness 3 (Non-vacuity + Exact Tightness for Theorem 4b at 4/3 — 4-Steiner Star Leaf):
     `a = 2, alpha1 = 1, w = 1, Cu = 2, delta = 1` gives `3 * 1 = 2 + 1`. -/
